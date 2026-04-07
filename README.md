@@ -1,6 +1,6 @@
 
 
-## Folder 1: Linear features affect pollination success in experimental plant communities
+## Folder 1: (In press) Linear features affect pollination success in experimental plant communities
 
 ## Folder 2: (Published) Corridor quality buffers extinction under extreme droughts in experimental metapopulations. https://doi.org/10.1002/ece3.10166
 
